@@ -1,0 +1,38 @@
+﻿<Page x:Class="HeatPro_WPF.HomePage"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="HomePage" 
+        Height="700" 
+        Width="1150"
+        Background="DarkRed">
+
+    <Grid>
+        <TextBlock HorizontalAlignment="Left" Height="82" Margin="26,27,0,0" TextWrapping="Wrap" Text="Home Page" Background="DarkRed" Foreground="White" FontSize="40" FontWeight="Bold" VerticalAlignment="Top" Width="285"/>
+        <Menu HorizontalAlignment="Left" Height="684" MaxWidth="306" Margin="850,0,0,0" Width="300" Background="OrangeRed" FontSize="30" FontWeight="DemiBold" RenderTransformOrigin="0.5,0.5">
+            <Button x:Name="btnLogOut" Background="OrangeRed" Width="298" Click="LogOut_Click">
+                <Grid Width="298">
+                    <Image Source="pack://application:,,,/HeatPro_WPF;component/images/LogOut_icon.png" Width="50" Height="50" Margin="10,15,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                    <TextBlock Text="Uitloggen" Margin="70,20,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Foreground="White"/>
+                </Grid>
+            </Button>
+            <Button x:Name="btnAanvragen" Background="OrangeRed" Width="298" Click="btnAanvragen_Click">
+                <Grid Width="298">
+                    <Image Source="pack://application:,,,/images/Aanvragen_icon.png"  Width="50" Height="50" Margin="10,15,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                    <TextBlock Text="Aanvragen" Margin="70,20,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Foreground="White"/>
+                </Grid>
+            </Button>
+            <Button x:Name="btnFacturen" Background="OrangeRed" Width="298" Click="btnFacturen_Click">
+                <Grid Width="298">
+                    <Image Source="pack://application:,,,/images/Facturen_icon.png"  Width="50" Height="50" Margin="10,15,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                    <TextBlock Text="Facturen" Margin="70,20,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Foreground="White"/>
+                </Grid>
+            </Button>
+            <Button x:Name="btnKlanten" Background="OrangeRed" Width="298" Click="btnKlanten_Click">
+                <Grid x:Name="gdKlantenNav" Width="298">
+                    <Image Source="pack://application:,,,/images/Klanten_icon.png"  Width="50" Height="50" Margin="10,15,0,0" HorizontalAlignment="Left" VerticalAlignment="Top"/>
+                    <TextBlock Text="Klanten" Margin="70,20,0,0" HorizontalAlignment="Left" VerticalAlignment="Top" Foreground="White"/>
+                </Grid>
+            </Button>
+        </Menu>
+    </Grid>
+</Page>
